@@ -1,0 +1,8 @@
+.env
+05_api_ve_rapor/.env
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.DS_Store
+Thumbs.db
