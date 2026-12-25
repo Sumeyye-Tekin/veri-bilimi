@@ -1,4 +1,0 @@
-Model,Accuracy,Macro Precision,Macro Recall,Macro F1,Negatif Sinif F1,Egitim Suresi (sn)
-Naive Bayes,0.8299,0.62,0.838,0.645,0.3889,0.01
-KNN,0.7805,0.5842,0.7649,0.5864,0.303,0.0
-Karar Agaci,0.6482,0.561,0.7441,0.5041,0.2368,1.11
