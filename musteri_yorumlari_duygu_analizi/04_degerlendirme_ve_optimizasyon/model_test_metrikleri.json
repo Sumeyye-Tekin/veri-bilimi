@@ -1,0 +1,23 @@
+{
+  "test_yorum_sayisi": 56015,
+  "best_alpha": 0.05,
+  "cv_macro_f1": 0.8461086355744545,
+  "accuracy": 0.8500937248951174,
+  "macro_precision": 0.7568046354439486,
+  "macro_recall": 0.8460518761350733,
+  "macro_f1": 0.7850336985844797,
+  "confusion_matrix": [
+    [
+      8401,
+      1603
+    ],
+    [
+      6794,
+      39217
+    ]
+  ],
+  "confusion_labels": [
+    "Negatif",
+    "Pozitif"
+  ]
+}
